@@ -23,8 +23,8 @@ import (
 	"time"
 )
 
-const releaseAPI = "https://api.github.com/repos/hleserg/1c_sql_perf_lab/releases/latest"
-const releaseDownloads = "https://github.com/hleserg/1c_sql_perf_lab/releases/download/"
+const releaseAPI = "https://api.github.com/repos/almaz-geo-bur/1c_sql_perf_lab/releases/latest"
+const releaseDownloads = "https://github.com/almaz-geo-bur/1c_sql_perf_lab/releases/download/"
 const windowsAsset = "1c_sql_perf_lab-windows-x64.zip"
 const maxUpdateZip = 64 << 20
 const maxUpdateExe = 128 << 20
@@ -222,7 +222,7 @@ func stageUpdate(ctx context.Context, client *http.Client, api, downloads, targe
 		return stagedUpdate{}, errors.New("неверный размер EXE")
 	}
 	info, err := buildinfo.ReadFile(s.exe)
-	if err != nil || info.Path != "github.com/hleserg/1c_sql_perf_lab" || binaryRelease(info) != r.Tag {
+	if err != nil || info.Path != "github.com/almaz-geo-bur/1c_sql_perf_lab" || binaryRelease(info) != r.Tag {
 		return stagedUpdate{}, errors.New("программа в архиве не соответствует опубликованной сборке")
 	}
 	arch, osName := "", ""

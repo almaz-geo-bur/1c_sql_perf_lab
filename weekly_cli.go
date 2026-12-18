@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/hleserg/1c_sql_perf_lab/lab"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/lab"
 )
 
 // This subcommand also serves the optional Windows Scheduled Task.

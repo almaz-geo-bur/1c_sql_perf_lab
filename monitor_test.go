@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hleserg/1c_sql_perf_lab/feed"
-	"github.com/hleserg/1c_sql_perf_lab/lab"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/feed"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/lab"
 )
 
 func TestMonitorRestartsAndQueuesOnlyCompletedDaysForConfiguredRepo(t *testing.T) {

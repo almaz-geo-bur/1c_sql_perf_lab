@@ -1,4 +1,4 @@
-module github.com/hleserg/1c_sql_perf_lab
+module github.com/almaz-geo-bur/1c_sql_perf_lab
 
 go 1.24.0
 
