@@ -10,7 +10,7 @@ import (
 	"text/tabwriter"
 	"time"
 
-	"github.com/hleserg/1c_sql_perf_lab/lab"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/lab"
 )
 
 func databaseStatus(ctx context.Context, p lab.Profile, login string) (lab.Report, error) {

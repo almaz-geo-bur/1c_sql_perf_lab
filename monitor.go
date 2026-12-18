@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/gofrs/flock"
-	"github.com/hleserg/1c_sql_perf_lab/feed"
-	"github.com/hleserg/1c_sql_perf_lab/lab"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/feed"
+	"github.com/almaz-geo-bur/1c_sql_perf_lab/lab"
 )
 
 const monitorInterval = 15 * time.Minute
